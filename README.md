@@ -16,3 +16,12 @@
 Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 mods and does not modify any game files, so you can launch either version anytime.
 
 > **Note:** Updater has not fully been tested yet.
+
+---
+
+### Known Bugs
+- **Practice — Savestates:** Loading a savestate after a wall break, floor break, or balcony break may not fully restore the stage.
+- **Practice — Repeat Action:** Sometimes doesn't replay a recording until you pause and unpause.
+- **Practice — Punish:** Combo counter / health bar may not count properly during combos with Punish enabled; dummy may not punish after blocking an electric.
+- **Practice — Wall Reset:** Fast reset doesn't restore a broken balcony; wall alignment on Hammerhead can be slightly off.
+- **Online Instant Rematch:** Across repeated rematches on the same stage, floor-break effects and particles can build up over time.
