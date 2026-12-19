@@ -1,6 +1,6 @@
 # Tekken 7 Plus
 
-A quality-of-life mod for Tekken 7 (PC) featuring a Practice Mode overhaul (savestates, Tekken 8-style punish recording, wall & position resets), Online Instant Rematch + lobby options (Random Stage / Character Select), offline Rematch with Random Stage, fast boot & loading, and a clean Main Menu.
+Tekken 7+ Beta v2.14 release (Practice overhaul, Online Instant Rematch + lobby options, rematch with random stage offline).
 
 **[Download here (Beta v2.14)](https://github.com/flawlesslaughter/Tekken-7-Plus/releases/download/v2.14/T7Plus_Core_v2.14.zip)**
 
