@@ -27,6 +27,7 @@ Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 m
 - **Practice — Punish:** Combo counter / health bar may not count properly during combos with Punish enabled; dummy may not punish after blocking an electric.
 - **Practice — Wall Reset:** Fast reset doesn't restore a broken balcony; wall alignment on Hammerhead can be slightly off.
 - **Online Instant Rematch:** Across repeated rematches on the same stage, floor-break effects and particles can build up over time.
+- **Online Lobby Rematch:** Choosing **Character Select** currently takes priority over **Return to Lobby** if the other player selects Return to Lobby.
 
 ### Upcoming Patches
 - Latency improvements online and offline (after extensive testing)
