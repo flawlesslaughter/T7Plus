@@ -9,3 +9,5 @@
 
 2. Make sure Steam is running and launch the game with `T7PlusLauncher.exe`.
 3. To update later, close Tekken 7 and run `T7PlusUpdater.exe` (never overwrites your `t7plus.ini` or saves).
+
+> **Note:** Updater has not fully been tested yet.
