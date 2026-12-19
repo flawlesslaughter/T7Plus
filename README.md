@@ -13,4 +13,6 @@
 
 3. To update later, close Tekken 7 and run `T7PlusUpdater.exe` (never overwrites your `t7plus.ini` or saves).
 
+Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 mods and does not modify any game files, so you can launch either version anytime.
+
 > **Note:** Updater has not fully been tested yet.
