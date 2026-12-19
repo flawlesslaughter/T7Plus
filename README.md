@@ -32,3 +32,4 @@ Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 m
 - Latency improvements online and offline (after extensive testing)
 - Customization all unlocked
 - Practice mode settings + fixes + binds
+- Potential netcode improvements
