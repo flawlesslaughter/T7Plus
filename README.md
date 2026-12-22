@@ -34,3 +34,7 @@ Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 m
 - Customization all unlocked
 - Practice mode settings + fixes + binds
 - Potential netcode improvements
+
+---
+
+This is an AI-assisted project.
