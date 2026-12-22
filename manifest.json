@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "Beta v2.14.1",
-        "date": "2026-12-22",
-        "notes": "Same as Beta v2.14, with a new icon for T7PlusLauncher.exe.",
-        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.1/T7Plus_Core_v2.14.1.zip",
-        "sha256": "1902900f813688590064fb79236391def87c1e760ce8ec9d3f76e6ace04572a2",
+        "version": "Beta v2.14.2",
+        "date": "2026-12-23",
+        "notes": "New updater window with buttons, instead of the cmd window.\nT7Plus now asks if you want to update when a new version is out. You can turn this off.\nEverything else is the same as before.",
+        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.2/T7Plus_Core_v2.14.2.zip",
+        "sha256": "f27923ef513f5b126ec7a1dbec521dee4ecd9f17781d9845635bad991365a68d",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
