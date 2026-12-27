@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "Beta v2.14.3",
-        "date": "2026-12-24",
-        "notes": "Added pre-release functionality to the updater.",
-        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.3/T7Plus_Core_v2.14.3.zip",
-        "sha256": "302bfa3205a12bde56797cb340939291a466a1756b8493d361720d4c59da6721",
+        "version": "Beta v2.14.4",
+        "date": "2026-12-28",
+        "notes": "Fixed Practice staying on a black screen when it takes a long time to load.\nAdded PracticeBlackScreen to t7plus.ini, set it to 0 to turn the black screen off.",
+        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.4/T7Plus_Core_v2.14.4.zip",
+        "sha256": "358161bf45daa1bbf9e3063a8325266a865886c0189a8b583d096cd58904f062",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
