@@ -12,7 +12,7 @@ T7Plus Beta v2.14.4 release (Tekken 7 - Practice overhaul, Online Instant Rematc
 
 [![Join](https://raw.githubusercontent.com/flawlesslaughter/T7Plus/meta/images/discord_join.svg)](https://discord.gg/EBvAEgYqq2)
 
-**[Guide and Overview of T7Plus](GUIDE.md)**
+**[Guide and Overview of T7Plus](https://flawlesslaughter.github.io/T7Plus/)**
 
 What changes have been made and how to use the new practice mode.
 
