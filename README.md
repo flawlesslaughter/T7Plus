@@ -4,11 +4,17 @@ T7Plus Beta v2.14.4 release (Tekken 7 - Practice overhaul, Online Instant Rematc
 
 **[Download here (Beta v2.14.4)](https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.4/T7Plus_Core_v2.14.4.zip)**
 
+---
+
+### Get the latest builds, test new features early, report bugs and give suggestions.
+
 **[Join the Discord community](https://discord.gg/EBvAEgYqq2)**
 
 [![Join](https://raw.githubusercontent.com/flawlesslaughter/T7Plus/meta/images/discord_join.svg)](https://discord.gg/EBvAEgYqq2)
 
-Get the latest builds, test new features early, report bugs and give suggestions.
+**[Guide and Overview of T7Plus](GUIDE.md)**
+
+What changes have been made and how to use the new practice mode.
 
 ### Install
 1. Extract the zip into your Tekken 7 folder (next to `TEKKEN 7.exe`):
