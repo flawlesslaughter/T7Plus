@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "Beta v2.14.5",
-        "date": "2026-12-29",
-        "notes": "Added version history to the updater.\nThe updater can now update itself.",
-        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.5/T7Plus_Core_v2.14.5.zip",
-        "sha256": "71dd265366ba0e5e293530bfcb6b55f8672d2f41e4d6ec368e501c1ad4afaa93",
+        "version": "Beta v2.14.6",
+        "date": "2026-12-31",
+        "notes": "Replays restored",
+        "url": "https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.6/T7Plus_Core_v2.14.6.zip",
+        "sha256": "3aab23773a2a98df8dad46a86a62a0b7cd26ee4f91e80a4d66e4f8b7bcb10dd2",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
@@ -14,6 +14,11 @@
         ]
     },
     "history": [
+        {
+            "version": "Beta v2.14.6",
+            "date": "2026-12-31",
+            "notes": "Replays restored"
+        },
         {
             "version": "Beta v2.14.5",
             "date": "2026-12-29",
