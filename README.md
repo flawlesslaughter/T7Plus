@@ -21,7 +21,7 @@ What changes have been made and how to use the new practice mode.
 ### What's new in v3.0
 - **Practice Mode:** New T7+ Practice Settings. Change the T7+ binds, choose which prompts are shown, and turn on a Tekken 8 style save state prompt.
   - **Shortcuts you can rebind:** Counter Hit Toggle, Guard All Toggle, Wall Resets, Swap Sides, Last Reset, Save State and Load State.
-  - **Punish:** Works after moves with higher pushback, including electric, plus other fixes.
+  - **Punish (Practice mode):** Works after moves with higher pushback, including electric, plus other fixes.
 - **Online + Netcode:**
   - One hidden frame of input delay is removed.
   - **One-sided rollback:** Fixed the one-sided rollback the latency change caused.
