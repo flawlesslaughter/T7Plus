@@ -9,7 +9,7 @@ article{padding:32px;overflow-wrap:break-word}article>:first-child{margin-top:0!
 p,ul,ol,table,blockquote,pre{margin:0 0 16px}h1,h2,h3{margin:24px 0 16px;line-height:1.25;font-weight:600}h1{font-size:2em;padding-bottom:.3em;border-bottom:1px solid var(--bdm)}h2{font-size:1.5em;padding-bottom:.3em;border-bottom:1px solid var(--bdm)}h3{font-size:1.25em}
 .anchor{display:none}
 a{color:var(--a);text-decoration:underline;text-underline-offset:.2rem}ul,ol{padding-left:2em}li+li{margin-top:.25em}li>p{margin-top:16px}blockquote>:last-child{margin-bottom:0}
-img{max-width:100%}hr{height:.25em;border:0;margin:24px 0;background:var(--bd)}blockquote{padding:0 1em;color:var(--mut);border-left:.25em solid var(--bd)}
+img{max-width:100%}hr{height:.25em;border:0;margin:24px 0;background:var(--bd)}hr.thin{height:1px}blockquote{padding:0 1em;color:var(--mut);border-left:.25em solid var(--bd)}
 code{padding:.2em .4em;font:85% ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;background:var(--code);border-radius:6px}pre{padding:16px;background:var(--sub);border-radius:6px;overflow:auto}pre code{padding:0;background:none}
 table{border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow:auto}th,td{padding:6px 13px;border:1px solid var(--bd)}th{font-weight:600}tr:nth-child(2n) td{background:var(--sub)}
 img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:has(.b){white-space:nowrap}
@@ -22,6 +22,8 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 <li><a href="#practice-mode">Practice Mode</a></li>
 <li><a href="#online">Online</a></li>
 <li><a href="#offline-vs">Offline VS</a></li>
+<li><a href="#customization">Customization</a></li>
+<li><a href="#t7-practice-settings">T7+ Practice Settings</a></li>
 <li><a href="#menus-and-loading">Menus and loading</a></li>
 <li><a href="#settings">Settings</a></li>
 </ul>
@@ -30,7 +32,7 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 <h3 id="shortcuts">Shortcuts</h3>
 <p>Most shortcuts use the <strong>Share</strong> button (<strong>View</strong> on Xbox). You can change which button that is in Tekken 7's normal <strong>Button Mapping</strong> settings:</p>
 <p><img class="m" src="media/share_button.jpg" alt="Changing the Share button in Tekken 7" width="800" height="378" loading="lazy" decoding="async"></p>
-<p>Changing the shortcuts themselves (like <img class="b" src="media/buttons/ps_share.svg" alt="Share" width="40" height="22"> + <img class="b" src="media/buttons/ps_cross.svg" alt="Cross" width="22" height="22">) isn't possible yet, but it's in the works.</p>
+<hr class="thin">
 <table>
 <thead>
 <tr>
@@ -106,6 +108,7 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 </tr>
 </tbody>
 </table>
+<p>You can change these shortcuts in <a href="#t7-practice-settings">T7+ Practice Settings</a>.</p>
 <h3 id="restart-at-the-wall">Restart at the wall</h3>
 <p><img class="b" src="media/buttons/ps_share.svg" alt="Share" width="40" height="22"> + <img class="b" src="media/buttons/dpad_left.svg" alt="Left" width="22" height="22"> / <img class="b" src="media/buttons/dpad_right.svg" alt="Right" width="22" height="22"> puts both characters at the left or right wall straight away. If the stage has no wall on that side, nothing happens.</p>
 <p><img class="m" src="media/wall_restart.webp" alt="Restarting at the left and right wall" width="640" height="360" loading="lazy" decoding="async"></p>
@@ -158,9 +161,10 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 <strong>How often a punish is used:</strong> press left / right on its slot.</li>
 <li>
 <strong>Hits before punish:</strong> how many of your moves the CPU blocks or gets hit by before it punishes.</li>
-<li>
-<strong>While standing punishes</strong> are used when the CPU is crouching, for example after it blocks a low.</li>
 </ul>
+<blockquote>
+<p><strong>Note:</strong> While standing punishes are used when the CPU is transitioning from crouch.<br>For example: After the CPU blocks a low</p>
+</blockquote>
 <hr>
 <h2 id="online">Online</h2>
 <p>These only work when <strong>both players</strong> have T7Plus. Against anyone else, online works like normal Tekken 7.</p>
@@ -170,19 +174,60 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 <h3 id="lobby-rematch-options">Lobby rematch options</h3>
 <p>In a lobby you can also choose <strong>Rematch - Random Stage</strong> or <strong>Character Select</strong> after a match.</p>
 <p><img class="m" src="media/lobby_rematch.jpg" alt="Rematch options in a lobby" width="640" height="300" loading="lazy" decoding="async"></p>
+<p>The lower option chosen between players takes priority.<br>For example: <strong>Return to Lobby</strong> takes priority over <strong>Character Select</strong>.</p>
+<h3 id="controller-setup-in-the-lobby">Controller Setup in the lobby</h3>
+<p>Open <strong>Controller Setup</strong> with the pause button or from the Display menu.</p>
+<p><img class="m" src="media/lobby_controller_setup.jpg" alt="Controller Setup open in a lobby" width="640" height="360" loading="lazy" decoding="async"></p>
+<h3 id="lower-delay-and-better-rollback">Lower delay and better rollback</h3>
+<p>Removes one hidden frame of input delay and allows up to 6 rollback frames, adjusted to your connection. Both players need the same version.</p>
+<p>If it causes problems, go to <strong>T7+ Settings</strong> in the main menu and turn on <strong>Original Online Netcode and Latency</strong>. If one player turns it on, both go back to the normal Tekken 7 netcode.</p>
 <hr>
 <h2 id="offline-vs">Offline VS</h2>
 <ul>
 <li>
 <strong>Rematch - Random Stage</strong> in the menu after a match.</li>
 <li>Faster loading into matches.</li>
+<li>One hidden frame of input delay is removed in offline modes.</li>
 </ul>
 <p><img class="m" src="media/offline_rematch.jpg" alt="Rematch - Random Stage in the offline menu" width="640" height="360" loading="lazy" decoding="async"></p>
+<hr>
+<h2 id="customization">Customization</h2>
+<h3 id="unlock-customization">Unlock Customization</h3>
+<p>Unlocks all customization. You get prompted the first time you open Customization.</p>
+<p><img class="m" src="media/unlock_first_time.jpg" alt="The question the first time you open Customization" width="640" height="297" loading="lazy" decoding="async"></p>
+<p>You can also do it later with <strong>Unlock Customization</strong> in <strong>T7+ Settings</strong>.</p>
+<p><img class="m" src="media/unlock_customization.jpg" alt="Unlock Customization in T7+ Settings" width="640" height="360" loading="lazy" decoding="async"></p>
+<ul>
+<li><strong>Back up your save first. This can't be undone.</strong></li>
+<li>It also applies to normal Tekken 7, because both use the same save.</li>
+<li>Paid DLC and a few special items stay locked.</li>
+</ul>
+<p>Your save is in <code>%LOCALAPPDATA%\TekkenGame\Saved\SaveGames</code>. Copy that folder somewhere safe while the game is closed.</p>
+<hr>
+<h2 id="t7-practice-settings">T7+ Practice Settings</h2>
+<p>Open the practice pause menu and go to <strong>T7+ Practice Settings</strong>, under <strong>Controller Setup</strong>.</p>
+<p><img class="m" src="media/practice_settings.webp" alt="T7+ Practice Settings in the pause menu, and the page it opens" width="800" height="347" loading="lazy" decoding="async"></p>
+<h3 id="t7-hud-settings">T7+ HUD Settings</h3>
+<p>Choose which T7+ prompts are shown at the bottom of the screen. The buttons still work when a prompt is hidden.</p>
+<p><img class="m" src="media/hud_settings.webp" alt="All prompts on, then some turned off" width="800" height="395" loading="lazy" decoding="async"></p>
+<h3 id="t7-practice-mode-binds">T7+ Practice Mode Binds</h3>
+<p>Change the buttons for Toggle Counter Hit, Toggle Guard All, Reset Right Wall, Reset Left Wall, Swap Sides, Last Reset, Save State and Load State.</p>
+<ul>
+<li>The first six always use <img class="b" src="media/buttons/ps_share.svg" alt="Share" width="40" height="22"> + a button. You don't need to hold <img class="b" src="media/buttons/ps_share.svg" alt="Share" width="40" height="22"> when binding them.</li>
+<li>Save State and Load State can use <img class="b" src="media/buttons/ps_share.svg" alt="Share" width="40" height="22"> + a button, or any button on its own that isn't used in Controller Setup.</li>
+<li>When binding, the pause button will unbind the input.</li>
+<li>
+<strong>Revert to T7+ Default Binds</strong> sets everything back.</li>
+</ul>
+<h3 id="save-state-prompt">Save State Prompt</h3>
+<p>Turn this on if you prefer the Tekken 8 style prompt. It asks before saving a state, and the game is held until you answer. Off by default.</p>
+<p><strong>Save State Prompt: ON</strong></p>
+<p><img class="m" src="media/save_state_prompt.jpg" alt="The Save State prompt" width="640" height="360" loading="lazy" decoding="async"></p>
 <hr>
 <h2 id="menus-and-loading">Menus and loading</h2>
 <ul>
 <li>Skips the startup logos and title screen.</li>
-<li>Simpler main menu: Online, VS Battle, Practice, Customization, Options and Exit Game.</li>
+<li>Simpler main menu: Online, VS Battle, Practice, Replays, Customization, Options, T7+ Settings and Exit Game.</li>
 <li>No NEW badges or news panel.</li>
 <li>Practice loads without the "Get ready for the next battle" screen.</li>
 </ul>
@@ -228,6 +273,19 @@ img.m{height:auto;display:block}img.b{vertical-align:middle;max-width:none}td:ha
 <tr>
 <td><code>RandomStagePool</code></td>
 <td>Which stages Random Stage can pick (stage IDs, for example <code>0,1,2,5</code>). Empty = all normal stages.</td>
+</tr>
+<tr>
+<td><code>LobbyControllerSetup</code></td>
+<td>Open Controller Setup with the pause button in the lobby</td>
+</tr>
+<tr>
+<td><code>VanillaNetcode</code></td>
+<td>
+<code>1</code> = normal Tekken 7 netcode. Same as the option in T7+ Settings.</td>
+</tr>
+<tr>
+<td><code>LocalLatencyReduction</code></td>
+<td>Remove the hidden frame of offline input delay</td>
 </tr>
 </tbody>
 </table>
