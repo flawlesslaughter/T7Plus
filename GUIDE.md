@@ -7,6 +7,8 @@ Everything T7Plus changes, and how to use it.
 - [Practice Mode](#practice-mode)
 - [Online](#online)
 - [Offline VS](#offline-vs)
+- [Customization](#customization)
+- [T7+ Practice Settings](#t7-practice-settings)
 - [Menus and loading](#menus-and-loading)
 - [Settings](#settings)
 
@@ -20,7 +22,7 @@ Most shortcuts use the **Share** button (**View** on Xbox). You can change which
 
 <img src="media/share_button.jpg" alt="Changing the Share button in Tekken 7" width="800">
 
-Changing the shortcuts themselves (like <img src="media/buttons/ps_share.svg" alt="Share" height="22" align="absmiddle">&nbsp;+&nbsp;<img src="media/buttons/ps_cross.svg" alt="Cross" height="22" align="absmiddle">) isn't possible yet, but it's in the works.
+---
 
 | PlayStation | Xbox | What it does |
 |---|---|---|
@@ -32,6 +34,8 @@ Changing the shortcuts themselves (like <img src="media/buttons/ps_share.svg" al
 | <img src="media/buttons/ps_share.svg" alt="Share" height="26" align="absmiddle">&nbsp;+&nbsp;<img src="media/buttons/ps_triangle.svg" alt="Triangle" height="26" align="absmiddle"> | <img src="media/buttons/xbox_view.svg" alt="View" height="26" align="absmiddle">&nbsp;+&nbsp;<img src="media/buttons/xbox_y.svg" alt="Y" height="26" align="absmiddle"> | Counter Hit on / off |
 | <img src="media/buttons/r3.svg" alt="R3" height="26" align="absmiddle"> | <img src="media/buttons/r3.svg" alt="R3" height="26" align="absmiddle"> | Save state |
 | <img src="media/buttons/l3.svg" alt="L3" height="26" align="absmiddle"> | <img src="media/buttons/l3.svg" alt="L3" height="26" align="absmiddle"> | Load state |
+
+You can change these shortcuts in [T7+ Practice Settings](#t7-practice-settings).
 
 ### Restart at the wall
 <img src="media/buttons/ps_share.svg" alt="Share" height="22" align="absmiddle">&nbsp;+&nbsp;<img src="media/buttons/dpad_left.svg" alt="Left" height="22" align="absmiddle">&nbsp;/&nbsp;<img src="media/buttons/dpad_right.svg" alt="Right" height="22" align="absmiddle"> puts both characters at the left or right wall straight away. If the stage has no wall on that side, nothing happens.
@@ -90,7 +94,8 @@ The Practice Dummy responds frame 1 with moves you recorded, after it blocks or 
 
 - **How often a punish is used:** press left / right on its slot.
 - **Hits before punish:** how many of your moves the CPU blocks or gets hit by before it punishes.
-- **While standing punishes** are used when the CPU is crouching, for example after it blocks a low.
+
+> **Note:** While standing punishes are used when the CPU is transitioning from crouch.<br>For example: After the CPU blocks a low
 
 ---
 
@@ -108,19 +113,78 @@ In a lobby you can also choose **Rematch - Random Stage** or **Character Select*
 
 <img src="media/lobby_rematch.jpg" alt="Rematch options in a lobby" width="640">
 
+The lower option chosen between players takes priority.<br>For example: **Return to Lobby** takes priority over **Character Select**.
+
+### Controller Setup in the lobby
+Open **Controller Setup** with the pause button or from the Display menu.
+
+<img src="media/lobby_controller_setup.jpg" alt="Controller Setup open in a lobby" width="640">
+
+### Lower delay and better rollback
+Removes one hidden frame of input delay and allows up to 6 rollback frames, adjusted to your connection. Both players need the same version.
+
+If it causes problems, go to **T7+ Settings** in the main menu and turn on **Original Online Netcode and Latency**. If one player turns it on, both go back to the normal Tekken 7 netcode.
+
 ---
 
 ## Offline VS
 - **Rematch - Random Stage** in the menu after a match.
 - Faster loading into matches.
+- One hidden frame of input delay is removed in offline modes.
 
 <img src="media/offline_rematch.jpg" alt="Rematch - Random Stage in the offline menu" width="640">
 
 ---
 
+## Customization
+
+### Unlock Customization
+Unlocks all customization. You get prompted the first time you open Customization.
+
+<img src="media/unlock_first_time.jpg" alt="The question the first time you open Customization" width="640">
+
+You can also do it later with **Unlock Customization** in **T7+ Settings**.
+
+<img src="media/unlock_customization.jpg" alt="Unlock Customization in T7+ Settings" width="640">
+
+- **Back up your save first. This can't be undone.**
+- It also applies to normal Tekken 7, because both use the same save.
+- Paid DLC and a few special items stay locked.
+
+Your save is in `%LOCALAPPDATA%\TekkenGame\Saved\SaveGames`. Copy that folder somewhere safe while the game is closed.
+
+---
+
+## T7+ Practice Settings
+Open the practice pause menu and go to **T7+ Practice Settings**, under **Controller Setup**.
+
+<img src="media/practice_settings.webp" alt="T7+ Practice Settings in the pause menu, and the page it opens" width="800">
+
+### T7+ HUD Settings
+Choose which T7+ prompts are shown at the bottom of the screen. The buttons still work when a prompt is hidden.
+
+<img src="media/hud_settings.webp" alt="All prompts on, then some turned off" width="800">
+
+### T7+ Practice Mode Binds
+Change the buttons for Toggle Counter Hit, Toggle Guard All, Reset Right Wall, Reset Left Wall, Swap Sides, Last Reset, Save State and Load State.
+
+- The first six always use <img src="media/buttons/ps_share.svg" alt="Share" height="22" align="absmiddle">&nbsp;+ a button. You don't need to hold <img src="media/buttons/ps_share.svg" alt="Share" height="22" align="absmiddle"> when binding them.
+- Save State and Load State can use <img src="media/buttons/ps_share.svg" alt="Share" height="22" align="absmiddle">&nbsp;+ a button, or any button on its own that isn't used in Controller Setup.
+- When binding, the pause button will unbind the input.
+- **Revert to T7+ Default Binds** sets everything back.
+
+### Save State Prompt
+Turn this on if you prefer the Tekken 8 style prompt. It asks before saving a state, and the game is held until you answer. Off by default.
+
+**Save State Prompt: ON**
+
+<img src="media/save_state_prompt.jpg" alt="The Save State prompt" width="640">
+
+---
+
 ## Menus and loading
 - Skips the startup logos and title screen.
-- Simpler main menu: Online, VS Battle, Practice, Customization, Options and Exit Game.
+- Simpler main menu: Online, VS Battle, Practice, Replays, Customization, Options, T7+ Settings and Exit Game.
 - No NEW badges or news panel.
 - Practice loads without the "Get ready for the next battle" screen.
 
@@ -140,3 +204,6 @@ Most people never need to change these. They're in `t7plus.ini` in your Tekken 7
 | `OnlineInstantRematch` | Instant rematch online |
 | `RematchOptions` | Random Stage and Character Select in the lobby rematch menu |
 | `RandomStagePool` | Which stages Random Stage can pick (stage IDs, for example `0,1,2,5`). Empty = all normal stages. |
+| `LobbyControllerSetup` | Open Controller Setup with the pause button in the lobby |
+| `VanillaNetcode` | `1` = normal Tekken 7 netcode. Same as the option in T7+ Settings. |
+| `LocalLatencyReduction` | Remove the hidden frame of offline input delay |

@@ -1,8 +1,8 @@
 # T7Plus
 
-T7Plus Beta v2.14.6 release (Tekken 7 - Practice overhaul, Online Instant Rematch + lobby options, rematch with random stage offline).
+T7Plus Beta v3.0 release (Tekken 7 - Practice overhaul, Online Instant Rematch + lobby options, rematch with random stage offline).
 
-**[Download here (Beta v2.14.6)](https://github.com/flawlesslaughter/T7Plus/releases/download/v2.14.6/T7Plus_Core_v2.14.6.zip)**
+**[Download here (Beta v3.0)](https://github.com/flawlesslaughter/T7Plus/releases/download/v3.0/T7Plus_Core_v3.0.zip)**
 
 ---
 
@@ -17,6 +17,21 @@ T7Plus Beta v2.14.6 release (Tekken 7 - Practice overhaul, Online Instant Rematc
 What changes have been made and how to use the new practice mode.
 
 **[Try new features and playtest netcode fixes here!](https://github.com/flawlesslaughter/T7Plus-PlayTest)**
+
+### What's new in v3.0
+- **Practice Mode:** New T7+ Practice Settings. Change the T7+ binds, choose which prompts are shown, and turn on a Tekken 8 style save state prompt.
+  - **Shortcuts you can rebind:** Counter Hit Toggle, Guard All Toggle, Wall Resets, Swap Sides, Last Reset, Save State and Load State.
+  - **Punish:** Works after moves with higher pushback, including electric, plus other fixes.
+- **Online + Netcode:**
+  - One hidden frame of input delay is removed.
+  - **One-sided rollback:** Fixed the one-sided rollback the latency change caused.
+  - **Online:** Up to 6 rollback frames, adjusted to your connection. Both players need the same version.
+  - **Lobby:** Controller Setup in lobby.
+  - **Rematch menu:** Return to Lobby now takes the highest priority after a match.
+- **Customization:** Unlock all customization items. Paid DLC and a few special items stay locked.
+- **Offline:** The same hidden frame of input delay is also removed.
+
+**[See all changes](https://github.com/flawlesslaughter/T7Plus/releases/tag/v3.0)**
 
 ### Install
 1. Extract the zip into your Tekken 7 folder (next to `TEKKEN 7.exe`):
@@ -38,16 +53,13 @@ Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 m
 ### Known Bugs
 - **Practice — Savestates:** Loading a savestate after a wall break, floor break, or balcony break may not fully restore the stage.
 - **Practice — Repeat Action:** Sometimes doesn't replay a recording until you pause and unpause.
-- **Practice — Punish:** Combo counter / health bar may not count properly during combos with Punish enabled; dummy may not punish after blocking an electric.
+- **Practice — Punish:** Combo counter / health bar may not count properly during combos with Punish enabled.
 - **Practice — Wall Reset:** Fast reset doesn't restore a broken balcony; wall alignment on Hammerhead can be slightly off.
 - **Online Instant Rematch:** Across repeated rematches on the same stage, floor-break effects and particles can build up over time.
-- **Online Lobby Rematch:** Choosing **Character Select** currently takes priority over **Return to Lobby** if the other player selects Return to Lobby.
 
 ### Upcoming Patches
-- Latency improvements online and offline (after extensive testing)
-- Customization all unlocked
-- Practice mode settings + fixes + binds
 - Potential netcode improvements
+- Faster loading for replays
 
 ---
 
