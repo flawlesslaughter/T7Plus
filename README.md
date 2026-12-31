@@ -27,7 +27,6 @@ What changes have been made and how to use the new practice mode.
   - **One-sided rollback:** Fixed the one-sided rollback the latency change caused.
   - **Online:** Up to 6 rollback frames, adjusted to your connection. Both players need the same version.
   - **Lobby:** Controller Setup in lobby.
-  - Controller binds from online lobby.
   - **Rematch menu:** Return to Lobby now takes the highest priority after a match.
 - **Customization:** Unlock all customization items. Paid DLC and a few special items stay locked.
 - **Offline:** The same hidden frame of input delay is also removed.
