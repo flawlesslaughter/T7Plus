@@ -1,6 +1,6 @@
 # T7Plus
 
-T7Plus Beta v3.0 release (Tekken 7 - Practice overhaul, Online Instant Rematch + lobby options, rematch with random stage offline).
+T7Plus Beta v3.0 release (Tekken 7 - Practice overhaul, Netcode + Latency improvements, Online Instant Rematch + lobby options, rematch with random stage offline).
 
 **[Download here (Beta v3.0)](https://github.com/flawlesslaughter/T7Plus/releases/download/v3.0/T7Plus_Core_v3.0.zip)**
 
