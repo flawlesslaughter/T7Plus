@@ -63,4 +63,6 @@ Made to work separately from vanilla Tekken 7 — works natively with Tekken 7 m
 
 ---
 
+**[Source code](https://github.com/flawlesslaughter/T7Plus/tree/main/source)** (GPL v3)
+
 This is an AI-assisted project.
